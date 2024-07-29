@@ -4,8 +4,7 @@
 Open Mind의 Branch 는 다음과 같은 형태로 작성하여야 합니다.
 
 ### Fixed Branch
-- `main`: 라이브(멘토링 리뷰) 배포용 브랜치
-- `dev` (default): 개발 서버를 배포하는 브랜치로, 기능 개발 및 버그 픽스가 완료된 코드가 Merge 되는 Target Branch 입니다.
+- `main` (default): 개발 서버를 배포하는 브랜치로, 기능 개발 및 버그 픽스가 완료된 코드가 Merge 되는 Target Branch 입니다.
 
 ### Temporary Branch
 -  `feat/#{issue_number}`: 기능 개발 브랜치, 기능 개발을 위한 브랜치로, `dev` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `dev` 브랜치로 Merge 됩니다.
