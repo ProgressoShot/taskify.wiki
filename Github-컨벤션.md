@@ -21,9 +21,9 @@ Open Mind의 Branch 는 다음과 같은 형태로 작성하여야 합니다.
   - Merge 후에는 해당 브랜치를 삭제합니다.
 
 ## Commit Message Convention
-커밋 메시지는 다음 포맷에 따라 작성합니다.
+커밋 메시지는 다음 포맷에 따라 작성합니다. (category는 feat, fix, docs, refactor, chore, test)
 ```
-[#{issue_number}] {title}
+[#{issue_number}] {category}/{title}
 
 {description}
 ```
@@ -31,9 +31,9 @@ Open Mind의 Branch 는 다음과 같은 형태로 작성하여야 합니다.
 ## Pull Request Convention
 
 ### Format
-Pull Request 의 Title 은 다음 포멧에 맞추어 작성되어야 합니다. 
+Pull Request 의 Title 은 다음 포멧에 맞추어 작성되어야 합니다. (category는 feat, fix, docs, refactor, chore, test)
 ```
-[#{issue_number}] {title}
+[#{issue_number}] {category}/{title}
 ```
 
 Pull Request 의 Description 은 다음 포멧에 맞추어 작성되어야 합니다. 
